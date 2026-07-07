@@ -1,0 +1,7 @@
+{
+  "name": "HentaiLA Stremio Addon",
+  "description": "Addon de Stremio que permite reproducir videos de HentaiLA directamente dentro de la aplicación.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
